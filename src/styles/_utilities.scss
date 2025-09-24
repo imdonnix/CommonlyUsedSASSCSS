@@ -1,0 +1,38 @@
+// Common Sass mixins
+
+// Flex center (horizontal + vertical)
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+// Absolute center (positioned element in parent)
+@mixin absolute-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+// Full screen (fill viewport)
+@mixin full-screen {
+  width: 100vw;
+  height: 100vh;
+}
+
+// Text truncate (ellipsis)
+@mixin truncate($width: 200px) {
+  max-width: $width;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+// Responsive container
+@mixin container($max-width: 1200px, $padding: 1rem) {
+  width: 100%;
+  max-width: $max-width;
+  margin: 0 auto;
+  padding: 0 $padding;
+}
